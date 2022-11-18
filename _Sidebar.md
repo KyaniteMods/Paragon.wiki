@@ -1,1 +1,1 @@
-deffe
+Paragon is a simple, easy-to-use and lightweight config library.

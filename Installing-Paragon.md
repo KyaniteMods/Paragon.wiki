@@ -19,3 +19,5 @@ include modImplementation("maven.modrinth:paragon:fabric-version")
 implementation fg.deobf('maven.modrinth:paragon:forge-version')
 ````
 If using Architectury, use the Fabric implementation in common build.gradle.
+
+[Next (creating a simple config)](https://github.com/KyaniteMods/Paragon/wiki/Creating-a-simple-config)

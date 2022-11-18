@@ -1,5 +1,5 @@
 ## Installation
-Latest versions: ```fabric-2.0-1.19x``` & ```forge-2.0-1.19x```
+Latest versions: ```fabric-2.1.0-1.19x``` & ```forge-2.1.0-1.19x```
 ### Repository (add to repositories)
 ````gradle
 maven {

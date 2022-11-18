@@ -10,11 +10,11 @@ maven {
     }
 }
 ````
-### Fabric (remove include if you dont want Paragon packed into your jar)
+### Fabric Installation
 ````gradle
 include modImplementation("maven.modrinth:paragon:fabric-version")
 ````
-### Forge
+### Forge Installation
 ````gradle
 implementation fg.deobf('maven.modrinth:paragon:forge-version')
 ````
